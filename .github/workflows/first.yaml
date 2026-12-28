@@ -26,4 +26,9 @@ jobs:
         run: write-output "windows string"
       - name: error-step
         run: doesnotexits
+#gh workflow view "first workflow" --web
+# gh workflow list
+# gh workflow disable
+# gh workflow enable "first workflow"
+# in commit messages: don't run [skip ci] [ci skip] [no ci] [skip actions] [actions skip]
 
