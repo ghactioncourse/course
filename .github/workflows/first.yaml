@@ -11,5 +11,17 @@ jobs:
         run: |
           node -v
           npm -v
-  parallel-job"
-    
+  parallel-job-macos:
+    runs-on: macos-latest
+    steps:
+      - name: view sw version 
+        run: sw_vers
+  dependandt-job:
+    runs-on: windows-latest
+    needs: run-shell-commands
+    steps:
+      - name: echo string
+        run: write-output "windows string"
+      - name: error-step
+        run: doesnotexists
+
