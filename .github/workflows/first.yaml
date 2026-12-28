@@ -14,9 +14,11 @@ jobs:
   parallel-job-ubuntu:
     runs-on: ubuntu-latest
     steps:
-      - name: view sw version 
-        run: sw_vers
-  dependandt-job:
+      - name: view system version
+        run: |
+          uname -a
+          cat /etc/os-release
+  dependent-job:
     runs-on: windows-latest
     needs: run-shell-commands
     steps:
