@@ -11,8 +11,8 @@ jobs:
         run: |
           node -v
           npm -v
-  parallel-job-macos:
-    runs-on: macos-latest
+  parallel-job-ubuntu:
+    runs-on: ubuntu-latest
     steps:
       - name: view sw version 
         run: sw_vers
