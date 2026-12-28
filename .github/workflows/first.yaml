@@ -23,5 +23,5 @@ jobs:
       - name: echo string
         run: write-output "windows string"
       - name: error-step
-        run: doesnotexists
+        run: doesnotexits
 
