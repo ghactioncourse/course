@@ -12,3 +12,7 @@ jobs:
           who-to-greet: Ali
       - name: Log Greeting Time
         run: echo "${{ steps.greet.outputs.time }}"
+
+
+# LINK: https://github.com/actions/hello-world-javascript-action
+# LINK: https://github.com/marketplace?type=actions
