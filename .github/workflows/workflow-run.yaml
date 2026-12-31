@@ -1,0 +1,13 @@
+name: Workflow Run
+on:
+  workflow_run:
+    workflows: [repo-events]
+    types: [completed]
+jobs:
+  echo-string:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "I was triggered because 'repo-events' was completed"
+
+
+#link: https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflow_run
